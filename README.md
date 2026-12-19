@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Messagerie instantanée — Mini-projet POO Java (ENSI Tanger)
 
 Application de messagerie client–serveur avec appels audio et vidéo (simulation de WhatsApp).
@@ -41,3 +42,6 @@ Application de messagerie client–serveur avec appels audio et vidéo (simulati
   ou `java -jar client/target/client.jar`
 
 Comptes de test : `amine`, `sara`, `youssef` — mot de passe `1234`.
+=======
+# YUDA
+>>>>>>> ef09af80659eb4f7cdd21c4924e1a0f825211dfa
