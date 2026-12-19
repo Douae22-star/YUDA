@@ -1,0 +1,5 @@
+# Copier ce fichier en database.properties (même dossier) et mettre votre mot de passe.
+# database.properties n'est pas envoyé sur Git : chacun garde le sien.
+db.url=jdbc:mysql://localhost:3306/messagerie?serverTimezone=UTC
+db.user=messagerie_app
+db.password=changez-moi

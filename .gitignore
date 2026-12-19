@@ -1,0 +1,9 @@
+# Compilation
+target/
+# IntelliJ
+.idea/
+*.iml
+# Fichiers reçus par le serveur
+uploads/
+# Mot de passe local de la base
+server/src/main/resources/database.properties
